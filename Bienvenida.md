@@ -1,6 +1,6 @@
 # Bienvenus!
 Empezamos nuestro proyecto
 ## Integrantes
-* Yo
-* Poch
-* Ro
+* KRASOWSKI BISSIO, Iván (ivankras30@gmail.com)
+* MADOU, Rocío (rocio.madou@gmail.com)
+* POCH, Gonzalo Julián (gon.estudianteslp@gmail.com)
