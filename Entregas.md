@@ -2,4 +2,15 @@
 
 ## Entrega 1
 Entrevistas + Cuestionarios + SRS
-((link a la descarga de la entrega == Drive o Docs o algo))
+
+###Entrevista 1
+(link)
+
+###Entrevista 2
+(link)
+
+###SRS
+(link)
+
+###Cuestionario
+(link)
