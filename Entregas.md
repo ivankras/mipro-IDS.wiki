@@ -10,7 +10,7 @@ Entrevistas + Cuestionarios + SRS
 https://drive.google.com/file/d/0BwKVMouUj3b7UlNnX2g5M1gxMlE/view?usp=sharing
 
 ###SRS
-https://drive.google.com/file/d/0ByQP-Vr8REtONVlLZndwTFBLWHc/view?usp=sharing
+https://drive.google.com/open?id=0ByQP-Vr8REtONm94c3lwMkJkd2c
 
 ###Cuestionario
 https://drive.google.com/file/d/0ByQP-Vr8REtOaHc1REt6am9MR0E/view?usp=sharing
