@@ -7,7 +7,7 @@ Entrevistas + Cuestionarios + SRS
 (link)
 
 ###Entrevista 2
-https://drive.google.com/file/d/0BwKVMouUj3b7UlNnX2g5M1gxMlE/view?usp=sharing
+https://docs.google.com/document/d/1ho_3iVTw3KqpFKn_BskggbDp-bhC4vK6dTqShR9NGog/edit?usp=sharing
 
 ###SRS
 https://drive.google.com/open?id=0ByQP-Vr8REtONm94c3lwMkJkd2c
