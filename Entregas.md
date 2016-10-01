@@ -10,3 +10,10 @@ Entrevistas + Cuestionarios + SRS
 ###[SRS](https://drive.google.com/open?id=0ByQP-Vr8REtONm94c3lwMkJkd2c)
 
 ###[Cuestionario](https://drive.google.com/open?id=0ByQP-Vr8REtOVy1hSFJCMXhuTWs)
+
+## Entrega 2
+Diagrama Entidad-Relación + Pila de Historias de Usuario
+
+###
+
+###[Historias de Usuario](https://www.pivotaltracker.com/n/projects/1874471)
