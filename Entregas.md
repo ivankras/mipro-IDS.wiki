@@ -14,6 +14,6 @@ Entrevistas + Cuestionarios + SRS
 ## Entrega 2
 Diagrama Entidad-Relación + Pila de Historias de Usuario
 
-###
+###[Diagrama Entidad-Relación](https://drive.google.com/open?id=0BwTWxgCyXdiNMUxaWE1EYzZIZ0U)
 
 ###[Historias de Usuario](https://www.pivotaltracker.com/n/projects/1874471)
