@@ -9,7 +9,7 @@ Entrevistas + Cuestionarios + SRS
 
 ###[SRS](https://drive.google.com/file/d/0ByQP-Vr8REtOd0R0Wm41YWNXUDA/view?usp=sharing)
 
-###[Cuestionario](https://drive.google.com/open?id=0ByQP-Vr8REtOVy1hSFJCMXhuTWs)
+###[Cuestionario](https://drive.google.com/file/d/0ByQP-Vr8REtOVGJpcElpV0RnUTA/view?usp=sharing)
 
 ## Entrega 2
 Diagrama Entidad-Relación + Pila de Historias de Usuario
