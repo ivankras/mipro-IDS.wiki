@@ -3,7 +3,7 @@
 ## Entrega 1
 Entrevistas + Cuestionarios + SRS
 
-###[Entrevista 1](https://drive.google.com/open?id=0BwTWxgCyXdiNR0JYMlJXLUpSaUE)
+###[Entrevista 1](https://drive.google.com/file/d/0BwTWxgCyXdiNelI2dHRpcWd0cDQ/view?usp=sharing)
 
 ###[Entrevista 2](https://drive.google.com/file/d/0BwKVMouUj3b7Z3NhQi1DVnNXelE/view?usp=sharing)
 
@@ -14,7 +14,7 @@ Entrevistas + Cuestionarios + SRS
 ## Entrega 2
 Diagrama Entidad-Relación + Pila de Historias de Usuario
 
-###[Diagrama Entidad-Relación](https://drive.google.com/open?id=0BwTWxgCyXdiNMUxaWE1EYzZIZ0U)
+###[Diagrama Entidad-Relación](https://drive.google.com/file/d/0BwTWxgCyXdiNcWowa2t2OTY2WmM/view?usp=sharing)
 
 ###[Historias de Usuario](https://www.pivotaltracker.com/n/projects/1874471)
 
