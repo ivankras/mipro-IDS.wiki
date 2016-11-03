@@ -1,6 +1,6 @@
 #Sprint 1
 Scrum Master: Iván Krasowski Bissio
-###**Día 1 (2/11)**
+**###Día 1 (2/11)**
 **¿Qué hicimos hoy?**
 
 Rocío: _Definí los modelos de usuario y administrador con la nueva gema instalada (devise). Solucioné los errores surgidos por utilizar dicha gema. Y borré el modelo administrador, que es innecesario, reemplazándolo por un atributo boolean dentro del usuario._
