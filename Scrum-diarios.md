@@ -32,7 +32,7 @@ Rocío: __
 
 Gonzalo: _Implementé todo lo referido a la visualización de los logros, sin contemplar el correcto funcionamiento de los botones. Solucioné conflictos y logré ver el resultado de lo realizado en el servidor local._
 
-Iván: __
+Iván: _Busqué soluciones para las vistas del layout y la creación de un logro, y las implementé (no sé si es correcto mi trabajo); generé la vista para editar un logro._
 
 **¿Qué problemas tuvimos?**
 
@@ -40,7 +40,7 @@ Rocío: __
 
 Gonzalo: _Desconozco los pasos a seguir para que el botón de eliminar funcione adecuadamente. _
 
-Iván: __
+Iván: _No entiendo cómo aplicar Bootstrap ni donde ubicar los stylesheets. No entiendo bien cómo se comunica la vista con el controller; no sé si nuevas funciones se definen en el controller o en el model. No sé cómo manejar un problema de validación del rango de un logro creado/modificado. No puedo solucionar el error que aparece cuando intento ver mi vista de nuevo en el servidor. No veo claramente la diferencia entre edit y update. Etcétera._
 
 **¿Qué haremos mañana?**
 
@@ -48,4 +48,4 @@ Rocío: __
 
 Gonzalo: _Consultar acerca del funcionamiento del botón de eliminar. Comenzar la historia de usuario que refiere a la visualización de los favores publicados. Añadir mejoras en lo que respecta al estilo e interfaz del sitio en general._
 
-Iván: __
+Iván: _Tratar de solucionar los problemas de hoy consultando. Si entiendo, escribir HTML y CSS para el layout y las vistas de new y edit; si no, seguir intentando aprender_
