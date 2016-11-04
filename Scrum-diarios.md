@@ -19,16 +19,16 @@ Iván: _Falta de experiencia con RoR: no tener claro cómo comenzar a trabajar c
 
 **¿Qué haremos mañana?**
 
-Rocío: _Definir parte de las vistas de inicio y cierre de sesión. Seguir investigando la gema. Seguir solucionando los atracos en GitHub_
+Rocío: _Definir parte de las vistas de inicio y cierre de sesión. Seguir investigando la gema. Seguir solucionando los atracos en GitHub._
 
-Gonzalo: _Seguir con la historia de ver el listado de logros_
+Gonzalo: _Seguir con la historia de ver el listado de logros._
 
-Iván: _Investigar y avanzar en el desarrollo de las vistas del layout (poco) y de logro nuevo_
+Iván: _Investigar y avanzar en el desarrollo de las vistas del layout (poco) y de logro nuevo._
 
 ##Día 2 (3/11)
 **¿Qué hicimos hoy?**
 
-Rocío: __
+Rocío: _Armé controladores para usuarios y aplicación. Definí la inicialización del puntaje del usuario en cero._
 
 Gonzalo: _Implementé todo lo referido a la visualización de los logros, sin contemplar el correcto funcionamiento de los botones. Solucioné conflictos y logré ver el resultado de lo realizado en el servidor local._
 
@@ -36,7 +36,7 @@ Iván: _Busqué soluciones para las vistas del layout y la creación de un logro
 
 **¿Qué problemas tuvimos?**
 
-Rocío: __
+Rocío: _No sé cómo hacer el inicio de sesión._
 
 Gonzalo: _Desconozco los pasos a seguir para que el botón de eliminar funcione adecuadamente. _
 
@@ -44,7 +44,7 @@ Iván: _No entiendo cómo aplicar Bootstrap ni donde ubicar los stylesheets. No 
 
 **¿Qué haremos mañana?**
 
-Rocío: __
+Rocío: _Preguntar sobre dudas. Empezar con la vista del inicio de sesión._
 
 Gonzalo: _Consultar acerca del funcionamiento del botón de eliminar. Comenzar la historia de usuario que refiere a la visualización de los favores publicados. Añadir mejoras en lo que respecta al estilo e interfaz del sitio en general._
 
