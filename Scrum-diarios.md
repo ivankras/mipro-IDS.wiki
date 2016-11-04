@@ -24,3 +24,28 @@ Rocío: _Definir parte de las vistas de inicio y cierre de sesión. Seguir inves
 Gonzalo: _Seguir con la historia de ver el listado de logros_
 
 Iván: _Investigar y avanzar en el desarrollo de las vistas del layout (poco) y de logro nuevo_
+
+##Día 2 (3/11)
+**¿Qué hicimos hoy?**
+
+Rocío: __
+
+Gonzalo: _Implementé todo lo referido a la visualización de los logros, sin contemplar el correcto funcionamiento de los botones. Solucioné conflictos y logré ver el resultado de lo realizado en el servidor local._
+
+Iván: __
+
+**¿Qué problemas tuvimos?**
+
+Rocío: __
+
+Gonzalo: _Desconozco los pasos a seguir para que el botón de eliminar funcione adecuadamente. _
+
+Iván: __
+
+**¿Qué haremos mañana?**
+
+Rocío: __
+
+Gonzalo: _Consultar acerca del funcionamiento del botón de eliminar. Comenzar la historia de usuario que refiere a la visualización de los favores publicados. Añadir mejoras en lo que respecta al estilo e interfaz del sitio en general._
+
+Iván: __
