@@ -38,7 +38,7 @@ Iván: _Busqué soluciones para las vistas del layout y la creación de un logro
 
 Rocío: _No sé cómo hacer el inicio de sesión._
 
-Gonzalo: _Desconozco los pasos a seguir para que el botón de eliminar funcione adecuadamente. _
+Gonzalo: _Desconozco los pasos a seguir para que el botón de eliminar funcione adecuadamente._
 
 Iván: _No entiendo cómo aplicar Bootstrap ni donde ubicar los stylesheets. No entiendo bien cómo se comunica la vista con el controller; no sé si nuevas funciones se definen en el controller o en el model. No sé cómo manejar un problema de validación del rango de un logro creado/modificado. No puedo solucionar el error que aparece cuando intento ver mi vista de nuevo en el servidor. No veo claramente la diferencia entre edit y update. Etcétera._
 
