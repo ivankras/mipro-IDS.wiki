@@ -39,3 +39,17 @@ _Se necesita mejorar la estética de las historias relativas a las sesiones y se
 **¿Qué haremos mañana?**
 
 _Terminar con la estética del registro e inicio de sesión de usuarios y trabajar con el cierre de sesión. Continuar con la historia de usuario de visualización de los favores. Continuar con las mejoras en la estética del sitio en general. Avanzar hacia la historia de eliminación de logro._
+
+##Día 4 (5/11)
+**¿Qué hicimos hoy?**
+
+__
+
+**¿Qué problemas tuvimos?**
+
+__
+
+
+**¿Qué haremos mañana?**
+
+__
