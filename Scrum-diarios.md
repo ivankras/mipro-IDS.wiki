@@ -43,13 +43,13 @@ _Terminar con la estética del registro e inicio de sesión de usuarios y trabaj
 ##Día 4 (5/11)
 **¿Qué hicimos hoy?**
 
-__
+_Arreglos menores. No avanzamos._
 
 **¿Qué problemas tuvimos?**
 
-__
+_Tuvimos que resolver otras actividades con una prioridad mayor, que nos ocuparon tiempo y energía._
 
 
 **¿Qué haremos mañana?**
 
-__
+_Aquello esperado en un comienzo para el día de hoy_
