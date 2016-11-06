@@ -22,3 +22,11 @@ Diagrama Entidad-Relación + Pila de Historias de Usuario
 PGP
 
 ###[PGP](https://drive.google.com/file/d/0BwTWxgCyXdiNQ0hwX2JPQU5DcFU/view?usp=sharing)
+
+##Entrega 4
+Diseño de Interfaces + Administración del Tratamiento de Riesgos
+
+###[Diseño de Interfaces](https://drive.google.com/file/d/0ByQP-Vr8REtOYm9NQ2lVMVhNOTA/view?usp=sharing)
+
+###[Riesgos]()
+
