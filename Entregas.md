@@ -28,5 +28,5 @@ Diseño de Interfaces + Administración del Tratamiento de Riesgos
 
 ###[Diseño de Interfaces](https://drive.google.com/file/d/0ByQP-Vr8REtOYm9NQ2lVMVhNOTA/view?usp=sharing)
 
-###[Riesgos]()
+###[Riesgos](https://drive.google.com/file/d/0BwTWxgCyXdiNQnVvTlJEVDdDQm8/view?usp=sharing)
 
