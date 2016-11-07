@@ -5,7 +5,6 @@ Scrum Master: Iván Krasowski Bissio
 
 _Agregamos las gemas devise y bootstrap-sass. Definimos los modelos de usuario y administrador con la nueva gema instalada (devise). Solucionamos los errores surgidos por utilizar dicha gema. Definimos el controlador y la vista de los logros. Borramos el modelo administrador, que es innecesario, reemplazándolo por un atributo boolean dentro del usuario. Empezamos la historia de ver el listado de logros. Agregamos la def index en el controlador de logros. Implementamos una parte de la vista del listado de logros. Empezamos la historia de crear un nuevo logro. Formamos una base para la vista del layout (pantalla general) y del new de logro._
 
-
 **¿Qué problemas tuvimos?**
 
 _Desconocimiento de la implementación y funcionalidad de la gema devise. Problemas con GitHub. No poder visualizar el resultado de lo realizado en el servidor local. Falta de experiencia con RoR: no tener claro cómo comenzar a trabajar con una historia._
@@ -49,7 +48,19 @@ _Arreglos menores. No avanzamos._
 
 _Tuvimos que resolver otras actividades con una prioridad mayor, que nos ocuparon tiempo y energía._
 
-
 **¿Qué haremos mañana?**
 
 _Aquello esperado en un comienzo para el día de hoy_
+
+##Día 5 (6/11)
+**¿Qué hicimos hoy?**
+
+_Avanzamos con la visualización del listado de favores y sus respectivos detalles. Agregamos el campo sexo al modelo del usuario._
+
+**¿Qué problemas tuvimos?**
+
+_No sabemos cómo modificar el huso horario del timestamps. Funcionamiento del archivo .gitignore_
+
+**¿Qué haremos mañana?**
+
+_Botones de inicio y cierre de sesión. Indagar más acerca del timestamps. Modificar las imágenes, colocando las correctas en su lugar. Verificar si es correcto agregar el nombre de usuario en el detalle de cada favor según la especificación del software. Continuar con las mejoras en la estética del sitio en general. Avanzar hacia la historia de eliminación de logro._
