@@ -64,3 +64,16 @@ _No sabemos cómo modificar el huso horario del timestamps. Funcionamiento del a
 **¿Qué haremos mañana?**
 
 _Botones de inicio y cierre de sesión. Indagar más acerca del timestamps. Modificar las imágenes, colocando las correctas en su lugar. Verificar si es correcto agregar el nombre de usuario en el detalle de cada favor según la especificación del software. Continuar con las mejoras en la estética del sitio en general. Avanzar hacia la historia de eliminación de logro._
+
+##Día 6 (7/11)
+**¿Qué hicimos hoy?**
+
+_El botón de inicio/cierre de sesión. Cambio de imágenes y zona horaria en timestamps. Avance en las validaciones de create y update de logro. Generación de código en destroy de logro._
+
+**¿Qué problemas tuvimos?**
+
+_No podemos personalizar la posición del botón y el color del link de inicio/cierre sesión. Problemas con GitHub. Las validaciones de logro no tiran más error, pero no funcionan correctamente._
+
+**¿Qué haremos mañana?**
+
+_Ver por qué no anda el sign up. Ver por qué no andan las validaciones de logro. Mejorar vistas. Verificar si es correcto agregar el nombre de usuario en el detalle de cada favor según la especificación del software (pendiente desde día 5)._
