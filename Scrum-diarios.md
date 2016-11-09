@@ -77,3 +77,17 @@ _No podemos personalizar la posición del botón y el color del link de inicio/c
 **¿Qué haremos mañana?**
 
 _Ver por qué no anda el sign up. Ver por qué no andan las validaciones de logro. Mejorar vistas. Verificar si es correcto agregar el nombre de usuario en el detalle de cada favor según la especificación del software (pendiente desde día 5)._
+
+##Día 7 (8/11)
+**¿Qué hicimos hoy?**
+
+_Se agregó el botón de "Nuevo logro" al listado de logros. Se dio por finalizada la historia de usuario ligada al listado de logros. Se corrigió la vista del listado y detalle de favores para que cada favor solicitado se muestre junto a su imagen correspondiente. Se agregó un límite de 140 caracteres para la descripción de cada favor en la vista correspondiente al listado de favores (la descripción puede leerse en su totalidad ingresando al detalle de cada favor). Se acomodó (en vista y funcionalidad) el botón de inicio/cierre sesión y se añadió el botón de "Registrate". Se comprobó el buen funcionamiento del proceso de registro de un usuario._
+
+**¿Qué problemas tuvimos?**
+
+_No encontramos la forma correcta de añadir el nombre del usuario correspondiente a cada favor publicado. Conversión de lenguaje al pasar un helper a partial._
+
+**¿Qué haremos mañana?**
+
+_Definir funcionamiento del botón de Comentarios. Buscar alternativas para que cada favor muestre al usuario que lo solicita. Finalizar todo lo correspondiente a vistas de registro, inicio y cierre de sesión. Solucionar validaciones de logro (consultar). Ver por qué en el listado de logros se siguen viendo los borrados. Comenzar el proceso de subida del sistema a Heroku_
+
