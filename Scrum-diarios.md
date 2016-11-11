@@ -89,5 +89,32 @@ _No encontramos la forma correcta de añadir el nombre del usuario correspondien
 
 **¿Qué haremos mañana?**
 
-_Definir funcionamiento del botón de Comentarios. Buscar alternativas para que cada favor muestre al usuario que lo solicita. Finalizar todo lo correspondiente a vistas de registro, inicio y cierre de sesión. Solucionar validaciones de logro (consultar). Ver por qué en el listado de logros se siguen viendo los borrados. Comenzar el proceso de subida del sistema a Heroku_
+_Definir funcionamiento del botón de Comentarios. Buscar alternativas para que cada favor muestre al usuario que lo solicita. Finalizar todo lo correspondiente a vistas de registro, inicio y cierre de sesión. Solucionar validaciones de logro (consultar). Ver por qué en el listado de logros se siguen viendo los borrados. Comenzar el proceso de subida del sistema a Heroku._
 
+##Día 8 (9/11)
+**¿Qué hicimos hoy?**
+
+_Añadimos el nombre de usuario correspondiente a cada favor publicado. Agregamos los comentarios, cambiando la estética de la visualización de cada favor. Agregamos un botón "Ofrecerme". Mejoramiento de las vistas de: registro, inicio de sesión.  Informe por :success. Normal funcionamiento del botón de submit. Puesta en funcionamiento de las bajas lógicas de logros. Validaciones de logros terminadas._
+
+**¿Qué problemas tuvimos?**
+
+_No encontramos la forma de que las imágenes conserven su proporcionalidad al modificarles el tamaño. No podemos subir el sistema a Heroku por errores._
+
+**¿Qué haremos mañana?**
+
+_Agregar comentarios a seeds.rb. Encontrar la forma de que las imágenes conserven su proporcionalidad al modificarles el tamaño. Agregar ventana de confirmación para el borrado de un logro y el cerrado de sesión. Mejorar vistas de: layout, edición y creación de logros. Subir el sistema a Heroku._
+
+##Día 9 (10/11)
+**¿Qué hicimos hoy?**
+
+_Agrego ciudad correspondiente a cada favor en detalle y listado. Modifico el tamaño máximo por defecto de las imágenes, conservando su proporcionalidad. Re-implemento el botón de Volver según las indicaciones de la API de Ruby. Agrego numeración a los comentarios y les doy un formato. Agrego comentarios en el seed, los cuales se agregaran por defecto al primer favor de la tabla. Vistas mejoradas de: layout, edición y creación de logros. Ventanas de confirmación para borrado de logro y cerrado de sesión agregadas. Sistema subido a Heroku._
+
+**¿Qué problemas tuvimos?**
+
+_Utilización de una imagen como fondo del layout. Errores varios con Heroku._
+
+**¿Qué haremos mañana?**
+
+_Presentación de la Demo 1_
+
+#Día 10 (11/11): DEMO 1
