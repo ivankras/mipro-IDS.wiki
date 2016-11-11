@@ -16,11 +16,11 @@ _Definir parte de las vistas de inicio y cierre de sesión. Seguir investigando 
 ##Día 2 (3/11)
 **¿Qué hicimos hoy?**
 
-_Armamos controladores para usuarios y aplicación. Definimos la inicialización del puntaje del usuario en cero. Implementamos todo lo referido a la visualización de los logros, sin contemplar el correcto funcionamiento de los botones. Solucionamos conflictos y logramos ver el resultado de lo realizado en el servidor local. Buscamos soluciones para las vistas del layout y la creación de un logro, y las implementamos (no sé si es correcto mi trabajo); generé la vista para editar un logro._
+_Armamos controladores para usuarios y aplicación. Definimos la inicialización del puntaje del usuario en cero. Implementamos todo lo referido a la visualización de los logros, sin contemplar el correcto funcionamiento de los botones. Solucionamos conflictos y logramos ver el resultado de lo realizado en el servidor local. Buscamos soluciones para las vistas del layout y la creación de un logro, y las implementamos (no sabemos si correctamente); generamos la vista para editar un logro._
 
 **¿Qué problemas tuvimos?**
 
-_No sabemos cómo hacer el inicio de sesión. Desconocemos los pasos a seguir para que el botón de eliminar funcione adecuadamente. No entendemos cómo aplicar Bootstrap ni dónde ubicar los stylesheets. No entendemos bien cómo se comunica la vista con el controller; no sabemos si nuevas funciones se definen en el controller o en el model. No sabemos cómo manejar un problema de validación del rango de un logro creado/modificado. No podemos solucionar el error que aparece cuando intentamos ver la vista de "nuevo logro" en el servidor. No vemos claramente la diferencia entre edit y update. Etcétera._
+_Desconocimiento sobre: cómo hacer el inicio de sesión; pasos a seguir para que el botón de eliminar funcione adecuadamente; cómo aplicar Bootstrap ni dónde ubicar los stylesheets; cómo se comunica la vista con el controller; si nuevas funciones se definen en el controller o en el model; cómo manejar un problema de validación del rango de un logro creado/modificado; diferencia entre edit y update. Incapacidad de solucionar el error que aparece cuando intentamos ver la vista de "nuevo logro" en el servidor. Etcétera._
 
 **¿Qué haremos mañana?**
 
@@ -29,11 +29,11 @@ _Preguntar sobre dudas. Empezar con la vista del inicio de sesión. Consultar ac
 ##Día 3 (4/11)
 **¿Qué hicimos hoy?**
 
-_Trabajamos con las vistas de las sesiones, añadiendo y modificando los atributos necesarios de los modelos. Se añadieron mejoras en lo que respecta al estilo e interfaz del sitio en general. El botón de editar y el de eliminar fueron implementados correctamente. Se eliminó la gema bootstrap para añadir manualmente los archivos que permiten utilizar los recursos que la gema provee. Se modificó la base de datos por defecto (sqlite3) por la seleccionada para el desarrollo del sistema (PostgreSQL). Se comenzó con la historia de usuario que refiere a la visualización de los favores publicados. Avanzamos bastante con HTML y CSS; entendimos más la relación MVC; modificamos el motor de base de datos por defecto por PostgreSQL. Dimos estilo a los formularios de creación y modificación de logros; definimos su funcionalidad, validaciones, etc (falta optimizar). Definimos un header para el layout principal del sitio y le impusimos un estilo (también puede mejorarse)._
+_Trabajamos con las vistas de las sesiones, añadiendo y modificando los atributos necesarios de los modelos. Añadimos mejoras en lo que respecta al estilo e interfaz del sitio en general. El botón de editar y el de eliminar fueron implementados correctamente. Eliminamos la gema bootstrap para añadir manualmente los archivos que permiten utilizar los recursos que la gema provee. Modificamos la base de datos por defecto (sqlite3) por la seleccionada para el desarrollo del sistema (PostgreSQL). Comenzamos con la historia de usuario que refiere a la visualización de los favores publicados. Avanzamos bastante con HTML y CSS; entendimos más la relación MVC. Dimos estilo a los formularios de creación y modificación de logros; definimos su funcionalidad, validaciones, etc (falta optimizar). Definimos un header para el layout principal del sitio y le impusimos un estilo (también puede mejorarse)._
 
 **¿Qué problemas tuvimos?**
 
-_Se necesita mejorar la estética de las historias relativas a las sesiones y seguir entendiendo la gema devise. No podemos concretar la finalización de la historia de usuario hasta definir por completo la estética general del sitio. Muchos lenguajes de programación diferentes, en conjunto con un framework que seguimos intentando entender. Siguen existiendo altercados con el manejo de GitHub._
+_Estética de las historias relativas a las sesiones y comprensión de la gema devise. Imposibilidad de concretar la finalización de la historia de usuario hasta definir por completo la estética general del sitio. Muchos lenguajes de programación diferentes, en conjunto con un framework que seguimos intentando entender. Siguen existiendo altercados con el manejo de GitHub._
 
 **¿Qué haremos mañana?**
 
@@ -46,20 +46,20 @@ _Arreglos menores. No avanzamos._
 
 **¿Qué problemas tuvimos?**
 
-_Tuvimos que resolver otras actividades con una prioridad mayor, que nos ocuparon tiempo y energía._
+_Surgimiento de otras actividades con una prioridad mayor, ocupantes de tiempo y energía._
 
 **¿Qué haremos mañana?**
 
-_Aquello esperado en un comienzo para el día de hoy_
+_Aquello esperado, en un comienzo, para el día de hoy_
 
 ##Día 5 (6/11)
 **¿Qué hicimos hoy?**
 
-_Avanzamos con la visualización del listado de favores y sus respectivos detalles. Agregamos el campo sexo al modelo del usuario._
+_Avanzamos con la visualización del listado de favores y sus respectivos detalles. Agregamos el campo "sexo" al modelo del usuario._
 
 **¿Qué problemas tuvimos?**
 
-_No sabemos cómo modificar el huso horario del timestamps. Funcionamiento del archivo .gitignore_
+_Modificación del huso horario del timestamps. Funcionamiento del archivo .gitignore_
 
 **¿Qué haremos mañana?**
 
@@ -68,11 +68,11 @@ _Botones de inicio y cierre de sesión. Indagar más acerca del timestamps. Modi
 ##Día 6 (7/11)
 **¿Qué hicimos hoy?**
 
-_El botón de inicio/cierre de sesión. Cambio de imágenes y zona horaria en timestamps. Avance en las validaciones de create y update de logro. Generación de código en destroy de logro._
+_El botón de inicio/cierre de sesión. Cambiamos imágenes y la zona horaria en timestamps. Avanzamos en las validaciones de create y update de logro. Generamos el código en destroy de logro._
 
 **¿Qué problemas tuvimos?**
 
-_No podemos personalizar la posición del botón y el color del link de inicio/cierre sesión. Problemas con GitHub. Las validaciones de logro no tiran más error, pero no funcionan correctamente._
+_Personalización de la posición del botón y el color del link de inicio/cierre sesión. Problemas con GitHub. Las validaciones de logro no tiran más error, pero no funcionan correctamente._
 
 **¿Qué haremos mañana?**
 
@@ -81,11 +81,11 @@ _Ver por qué no anda el sign up. Ver por qué no andan las validaciones de logr
 ##Día 7 (8/11)
 **¿Qué hicimos hoy?**
 
-_Se agregó el botón de "Nuevo logro" al listado de logros. Se dio por finalizada la historia de usuario ligada al listado de logros. Se corrigió la vista del listado y detalle de favores para que cada favor solicitado se muestre junto a su imagen correspondiente. Se agregó un límite de 140 caracteres para la descripción de cada favor en la vista correspondiente al listado de favores (la descripción puede leerse en su totalidad ingresando al detalle de cada favor). Se acomodó (en vista y funcionalidad) el botón de inicio/cierre sesión y se añadió el botón de "Registrate". Se comprobó el buen funcionamiento del proceso de registro de un usuario._
+_Agregamos el botón de "Nuevo logro" al listado de logros. Dimos por finalizada la historia de usuario ligada al listado de logros. Corregimos la vista del listado y detalle de favores para que cada favor solicitado se muestre junto a su imagen correspondiente. Agregamos un límite de 140 caracteres para la descripción de cada favor en la vista correspondiente al listado de favores (la descripción puede leerse en su totalidad ingresando al detalle de cada favor). Acomodamos (en vista y funcionalidad) el botón de inicio/cierre sesión y añadimos el botón de "Registrate". Comprobamos el buen funcionamiento del proceso de registro de un usuario._
 
 **¿Qué problemas tuvimos?**
 
-_No encontramos la forma correcta de añadir el nombre del usuario correspondiente a cada favor publicado. Conversión de lenguaje al pasar un helper a partial._
+_Inconvenientes con el agregado del nombre del usuario correspondiente a cada favor publicado. Conversión de lenguaje al pasar un helper a partial._
 
 **¿Qué haremos mañana?**
 
@@ -94,11 +94,11 @@ _Definir funcionamiento del botón de Comentarios. Buscar alternativas para que 
 ##Día 8 (9/11)
 **¿Qué hicimos hoy?**
 
-_Añadimos el nombre de usuario correspondiente a cada favor publicado. Agregamos los comentarios, cambiando la estética de la visualización de cada favor. Agregamos un botón "Ofrecerme". Mejoramiento de las vistas de: registro, inicio de sesión.  Informe por :success. Normal funcionamiento del botón de submit. Puesta en funcionamiento de las bajas lógicas de logros. Validaciones de logros terminadas._
+_Añadimos el nombre de usuario correspondiente a cada favor publicado. Agregamos los comentarios, cambiando la estética de la visualización de cada favor. Agregamos un botón "Ofrecerme". Mejoramos de las vistas de: registro, inicio de sesión.  Corregimos el informe por :success. Logramos el normal funcionamiento del botón de submit. Pusimos en funcionamiento de las bajas lógicas de logros. Terminamos las validaciones de logros._
 
 **¿Qué problemas tuvimos?**
 
-_No encontramos la forma de que las imágenes conserven su proporcionalidad al modificarles el tamaño. No podemos subir el sistema a Heroku por errores._
+_Conservación de las proporciones de una foto al modificar su tamaño. Errores para subir el sistema a Heroku._
 
 **¿Qué haremos mañana?**
 
@@ -107,7 +107,7 @@ _Agregar comentarios a seeds.rb. Encontrar la forma de que las imágenes conserv
 ##Día 9 (10/11)
 **¿Qué hicimos hoy?**
 
-_Agrego ciudad correspondiente a cada favor en detalle y listado. Modifico el tamaño máximo por defecto de las imágenes, conservando su proporcionalidad. Re-implemento el botón de Volver según las indicaciones de la API de Ruby. Agrego numeración a los comentarios y les doy un formato. Agrego comentarios en el seed, los cuales se agregaran por defecto al primer favor de la tabla. Vistas mejoradas de: layout, edición y creación de logros. Ventanas de confirmación para borrado de logro y cerrado de sesión agregadas. Sistema subido a Heroku._
+_Agregamos la ciudad correspondiente a cada favor en detalle y listado. Modificamos el tamaño máximo por defecto de las imágenes, conservando su proporcionalidad. Re-implementamos el botón de Volver según las indicaciones de la API de Ruby. Agregamos numeración a los comentarios y les dimos un formato. Agregamos comentarios en el seed, los cuales se agregarán por defecto al primer favor de la tabla. Mejoramos las vistas de: layout, edición y creación de logros. Agregamos ventanas de confirmación para borrado de logro y cerrado de sesión. Subimos el sistema a Heroku._
 
 **¿Qué problemas tuvimos?**
 
@@ -115,6 +115,6 @@ _Utilización de una imagen como fondo del layout. Errores varios con Heroku._
 
 **¿Qué haremos mañana?**
 
-_Presentación de la Demo 1_
+_Presentar de la Demo 1_
 
 #Día 10 (11/11): DEMO 1
