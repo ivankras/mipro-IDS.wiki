@@ -118,3 +118,15 @@ _Utilización de una imagen como fondo del layout. Errores varios con Heroku._
 _Presentar de la Demo 1_
 
 #Día 10 (11/11): DEMO 1
+
+##Día 11 (12/11)
+
+**¿Qué hicimos hoy?**
+
+_Agregamos el mensaje de confirmación para el borrado de un logro. Agregamos la validación para que los usuariosdeban ser mayores de 18 años._
+
+**¿Qué problemas tuvimos?**
+_Envío de mail para recuperar contraseña._
+
+**¿Qué haremos mañana?**
+_Agregar un botón en la pantalla principal que redirija al listado de logros. Terminar con las correcciones de las historias rechazadas._
