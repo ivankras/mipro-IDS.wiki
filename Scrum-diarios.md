@@ -118,6 +118,9 @@ _Utilización de una imagen como fondo del layout. Errores varios con Heroku._
 _Presentar de la Demo 1_
 
 #Día 10 (11/11): DEMO 1
+_______________________________________________________________________________________________________________
+#Sprint 2
+Scrum Master: Gonzalo Julián Poch
 
 ##Día 11 (12/11)
 
