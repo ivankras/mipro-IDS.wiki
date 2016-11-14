@@ -126,9 +126,11 @@ _Presentar de la Demo 1_
 _Agregamos el mensaje de confirmación para el borrado de un logro. Agregamos la validación para que los usuarios deban ser mayores de 18 años._
 
 **¿Qué problemas tuvimos?**
+
 _Envío de mail para recuperar contraseña._
 
 **¿Qué haremos mañana?**
+
 _Agregar un botón en la pantalla principal que redirija al listado de logros. Terminar con las correcciones de las historias rechazadas._
 
 ##Día 12 (13/11)
@@ -138,7 +140,9 @@ _Agregar un botón en la pantalla principal que redirija al listado de logros. T
 _Se agregó el botón en la pantalla principal que redirige al listado de logros, cuando el usuario loggeado es administrador._
 
 **¿Qué problemas tuvimos?**
+
 _Actividades de mayor prioridad impidieron grandes avances en cuestiones de codificación._
 
 **¿Qué haremos mañana?**
+
 _Terminar las correcciones de las historias rechazadas._
