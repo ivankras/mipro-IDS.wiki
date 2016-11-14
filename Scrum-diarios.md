@@ -146,3 +146,38 @@ _Actividades de mayor prioridad impidieron grandes avances en cuestiones de codi
 **¿Qué haremos mañana?**
 
 _Terminar las correcciones de las historias rechazadas._
+
+##Día 13 (14/11)
+
+
+##Día 14 (15/11)
+
+
+##Día 15 (16/11)
+
+
+##Día 16 (17/11)
+
+
+##Día 17 (18/11)
+
+
+##Día 18 (19/11)
+
+
+##Día 19 (20/11)
+
+
+##Día 20 (21/11)
+
+
+##Día 21 (22/11)
+
+
+##Día 22 (23/11)
+
+
+##Día 23 (24/11)
+
+
+##Día 24 (25/11)
