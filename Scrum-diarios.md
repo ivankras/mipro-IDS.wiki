@@ -152,6 +152,17 @@ _Terminar las correcciones de las historias rechazadas._
 
 ##Día 13 (14/11)
 
+**¿Qué hicimos hoy?**
+
+_Corrección de validación de logro. Introducción de una barra de menú lateral. Inicio de la historia de usuario relacionada a la compra de puntos. Acondicionar los modelos de favores a sus relaciones con usuarios, reseñas y comentarios. Agregar funcionalidad a la barra lateral. Formular la solicitud de un nuevo favor._
+
+**¿Qué problemas tuvimos?**
+
+_Rendimiento de una de las pcs. Manejo de Bootstrap. Problemas con la configuración de envíos de mails. El Scrum Master modificó una migración y generó grandes inconvenientes._
+
+**¿Qué haremos mañana?**
+
+_Acondicionar los modelos de favores a sus relaciones con usuarios, reseñas y comentarios. Agregar funcionalidad a la barra lateral. Formular la solicitud de un nuevo favor. Continuar con las validaciones y modificaciones de historias del Sprint 1._
 
 ##Día 14 (15/11)
 
