@@ -166,6 +166,17 @@ _Acondicionar los modelos de favores a sus relaciones con usuarios, reseñas y c
 
 ##Día 14 (15/11)
 
+**¿Qué hicimos hoy?**
+
+_Límite de caracteres para título de favores, descripción y respuesta de comentarios. Funcionalidad y condicionamiento a la barra lateral. Generación del formulario de favor nuevo. Correción de errores en la denominación de los métodos ligados a la compra de puntos. Se agrega un botón en el formulario de compra que muestra detalles de la misma en el momento de consulta._
+
+**¿Qué problemas tuvimos?**
+
+_Solicitud de foto de favor. Utilizar las entradas del formulario de compra para modificar los datos locales._
+
+**¿Qué haremos mañana?**
+
+_Consultar por la solicitud de foto de favor. Acomodar la vista del formulario de nuevo favor. Seguir relacionando modelos de favor, usuario, comentario, logro. Consultar sobre la comunicación de las entradas (inputs) con los datos locales. Corregir el funcionamiento de los botones de 'Comprar' y 'Cancelar' en el formulario de compra._
 
 ##Día 15 (16/11)
 
