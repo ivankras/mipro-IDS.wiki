@@ -186,7 +186,7 @@ _Historia de creación de favor finalizada. Mejorada la barra lateral. Relaciona
 
 **¿Qué problemas tuvimos?**
 
-_Conceptos de CSS. Problemas con los links en los mails que envía el mailer. _
+_Conceptos de CSS. Problemas con los links en los mails que envía el mailer._
 
 **¿Qué haremos mañana?**
 
@@ -196,7 +196,7 @@ _Relacionar logro y usuario. Empezar la historia de eliminación de favor. Agreg
 
 **¿Qué hicimos hoy?**
 
-_ Intento de modificación de formato de las tablas (colores). Se finalizó la historia de usuario ligada a la compra de puntos. Se estudió del código de devise del controller de registro de usuarios. Se agregó una ventana emergente que pide confirmación al momento de realizar la compra. Se agregaron notificaciones una vez efectuada la compra y se agregaron tarjetas de prueba para los casos en los que la compra no debe realizarse. Lógica adicional para el botón de Ver Compra. Se implementó cálculo del logro para usuario._
+_Intento de modificación de formato de las tablas (colores). Se finalizó la historia de usuario ligada a la compra de puntos. Se estudió del código de devise del controller de registro de usuarios. Se agregó una ventana emergente que pide confirmación al momento de realizar la compra. Se agregaron notificaciones una vez efectuada la compra y se agregaron tarjetas de prueba para los casos en los que la compra no debe realizarse. Lógica adicional para el botón de Ver Compra. Se implementó cálculo del logro para usuario._
 
 **¿Qué problemas tuvimos?**
 
@@ -204,7 +204,7 @@ _Las tablas no se corresponden con lo asignado en el código CSS. Consulta de du
 
 **¿Qué haremos mañana?**
 
-_Relacionar logro y usuario. Empezar la historia de eliminación de favor. Agregar tarjetas de prueba para casos en los que no se debe efectuar la compra. Terminar con la historia de modificación de datos del usuario y mejoras menores. Avanzar con eliminación de favor, búsqueda y filtrado. _
+_Relacionar logro y usuario. Empezar la historia de eliminación de favor. Agregar tarjetas de prueba para casos en los que no se debe efectuar la compra. Terminar con la historia de modificación de datos del usuario y mejoras menores. Avanzar con eliminación de favor, búsqueda y filtrado._
 
 ##Día 17 (18/11)
 
