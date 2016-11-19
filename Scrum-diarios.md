@@ -208,6 +208,17 @@ _Relacionar logro y usuario. Empezar la historia de eliminación de favor. Agreg
 
 ##Día 17 (18/11)
 
+**¿Qué hicimos hoy?**
+
+_Historia de edición de favor iniciada y terminada. Avanzada la historia de eliminación de logro. Mayor acondicionamiento de la barra lateral. Cálculo de logro a usuario al comprar puntos y pedir favor. Agregado de campo "activo" a favor. Comienzo de generación de seed final para Demo 2 (incluirá logros asignados a los usuarios). Avances con eliminación de favor, búsqueda y filtrado. Finalizada la historia de edición de los datos de un usuario. Continuación con la recuperación de la clave. Corrección y finalización del registro de usuarios._
+
+**¿Qué problemas tuvimos?**
+
+_Problemas para sobrescribir registro por devise (cálculo de logro a usuario creado). Desconocimiento sobre el tipo de baja de favor (lógica o física). Desconocimiento de cómo realizar filtrados y búsquedas acumulativos. Problemática con los filtros hacia los links del Hotmail. Las tablas siguen sin corresponderse con lo implementado en el código CSS._
+
+**¿Qué haremos mañana?**
+
+_Seguir investigando sobreescritura de devise. Seguir armando seed. Finalizar historia de eliminación de favor. Avanzar con búsqueda y filtrado. Empezar con la codificación para el ofrecimiento del favor. Seguir mejorando el sitio con algunos features._
 
 ##Día 18 (19/11)
 
