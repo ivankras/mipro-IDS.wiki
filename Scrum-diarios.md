@@ -222,8 +222,31 @@ _Seguir investigando sobreescritura de devise. Seguir armando seed. Finalizar hi
 
 ##Día 18 (19/11)
 
+**¿Qué hicimos hoy?**
+
+_Se avanzó con la implementación del filtrado de favores. Se agregaron los campos de búsqueda como también los botones correspondientes._
+
+**¿Qué problemas tuvimos?**
+
+_Desconocimiento de cómo realizar búsquedas por dos criterios. Al cambiar el formato de los favores de tabla a contenedor, la barra lateral se desplaza a un lugar indeseado._
+
+**¿Qué haremos mañana?**
+
+_Terminar de implementar la búsqueda correctamente. Ver cómo funciona la gema para contar visitas._
 
 ##Día 19 (20/11)
+
+**¿Qué hicimos hoy?**
+
+_Se finalizó la implementación del filtrado de favores. Se corrigió un problema que hacía que los favores sin foto no mostraran la imagen por defecto. Se agregó un botón que permite reiniciar la búsqueda._
+
+**¿Qué problemas tuvimos?**
+
+_Imposibilidad de usar una gema para contar visitas adecuadamente._
+
+**¿Qué haremos mañana?**
+
+_Preguntar cómo implementar el orden por visitas. Agregar mensajes de error para filtrados incorrectos._
 
 
 ##Día 20 (21/11)
