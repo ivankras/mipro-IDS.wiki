@@ -251,6 +251,17 @@ _Preguntar cómo implementar el orden por visitas. Agregar mensajes de error par
 
 ##Día 20 (21/11)
 
+**¿Qué hicimos hoy?**
+
+_Implementación de la vista del perfil de usuario. Agregado de ícono (favicon) a la página. Finalización de la historia de eliminación de favor. Implementación de un seed estándar. Finalizada la asignación de logro a usuario. Se agregaron mensajes de error para filtrados incorrectos. Se añadió una barra lateral izquierda para contener el filtrado y el orden. Se implementó el orden por visitas y se agregó a las vistas de los favores su cantidad de visitas correspondientes. Mejoras menores en las vistas._
+
+**¿Qué problemas tuvimos?**
+
+_Devise. Problemas con la implementación del ofrecimiento de un usuario._
+
+**¿Qué haremos mañana?**
+
+_Mejorar algunas vistas. Realizar algunas pruebas de regresión. Generar una vista de bienvenida. Investigación para terminar con la historia restante y continuación de features de la página._
 
 ##Día 21 (22/11)
 
@@ -261,4 +272,5 @@ _Preguntar cómo implementar el orden por visitas. Agregar mensajes de error par
 ##Día 23 (24/11)
 
 
-##Día 24 (25/11)
+#Día 24 (25/11): DEMO 2
+_______________________________________________________________________________________________________________
