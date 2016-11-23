@@ -266,6 +266,7 @@ _Mejorar algunas vistas. Realizar algunas pruebas de regresión. Generar una vis
 ##Día 21 (22/11)
 
 
+
 ##Día 22 (23/11)
 
 
