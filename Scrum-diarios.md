@@ -115,7 +115,7 @@ _Utilización de una imagen como fondo del layout. Errores varios con Heroku._
 
 **¿Qué haremos mañana?**
 
-_Presentar de la Demo 1_
+_Presentar la Demo 1_
 
 #Día 10 (11/11): DEMO 1
 _______________________________________________________________________________________________________________
@@ -294,6 +294,11 @@ _Consulta de ideas para mejorar la historia de ofrecimiento con el equipo y term
 
 ##Día 23 (24/11)
 
+
+
+**¿Qué haremos mañana?**
+
+_Presentar la Demo 2._
 
 #Día 24 (25/11): DEMO 2
 _______________________________________________________________________________________________________________
