@@ -266,9 +266,31 @@ _Mejorar algunas vistas. Realizar algunas pruebas de regresión. Generar una vis
 ##Día 21 (22/11)
 
 
+**¿Qué hicimos hoy?**
+
+_Se mejoró la vista del listado de favores, disponiéndolos en un contenedor simple con fondo blanco y borde negro. Se eliminaron botones sin utilidad de la barra lateral derecha. Generación de pantalla de bienvenida y de vista de perfil de usuario. Modificación de la vistas para que sigan una lógica común._
+
+**¿Qué problemas tuvimos?**
+
+_Imposibilidad de usar una gema para contar visitas adecuadamente. Diseño de bienvenida, ocultar parte del layout en una vista._
+
+**¿Qué haremos mañana?**
+
+_Mejorar vista de perfil de usuario. Tratar de acomodar la pantalla de bienvenida. Empezar con la historia restante del Sprint 2 (Ofrecimientos de usuario)._
 
 ##Día 22 (23/11)
 
+**¿Qué hicimos hoy?**
+
+_Comienzo con la historia de Ofrecimiento de usuarios y consulta de errores con los profesores de la cátedra. Finalizada la vista de perfil de usuario. Desistencia de pantalla de bienvenida (está fuera de los requerimientos). Prueba en producción._
+
+**¿Qué problemas tuvimos?**
+
+_Problemas con el pasaje de parámetros dentro de los métodos del controller. Carga de CSS en producción._
+
+**¿Qué haremos mañana?**
+
+_Consulta de ideas para mejorar la historia de ofrecimiento con el equipo y terminar su implementación. Mejoras menores al sitio. Carga final en Heroku._
 
 ##Día 23 (24/11)
 
