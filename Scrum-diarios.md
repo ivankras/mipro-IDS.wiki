@@ -294,7 +294,13 @@ _Consulta de ideas para mejorar la historia de ofrecimiento con el equipo y term
 
 ##Día 23 (24/11)
 
+**¿Qué hicimos hoy?**
 
+_Se corrigió el link que se envía en el mail para recuperar la contraseña. Se implementó la vista del ofrecimiento junto con su eliminación. Mejoras en las vistas. Se cargó el sitio en Heroku._
+
+**¿Qué problemas tuvimos?**
+
+_Nada, somos buenísimos._
 
 **¿Qué haremos mañana?**
 
