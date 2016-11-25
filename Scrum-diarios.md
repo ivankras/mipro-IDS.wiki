@@ -115,7 +115,7 @@ _Utilización de una imagen como fondo del layout. Errores varios con Heroku._
 
 **¿Qué haremos mañana?**
 
-_Presentar la Demo 1_
+_Presentar la Demo 1._
 
 #Día 10 (11/11): DEMO 1
 _______________________________________________________________________________________________________________
@@ -182,7 +182,7 @@ _Consultar por la solicitud de foto de favor. Acomodar la vista del formulario d
 
 **¿Qué hicimos hoy?**
 
-_Historia de creación de favor finalizada. Mejorada la barra lateral. Relacionados favor, usuario, comentario. Configurar de forma exitosa el mailer. Modificar las vistas relacionadas con el registro y la sesión del usuario. Lógica adicional para el botón de Ver Compra. Se agrega funcionamiento al botón de Comprar y Cancelar_
+_Historia de creación de favor finalizada. Mejorada la barra lateral. Relacionados favor, usuario, comentario. Configurar de forma exitosa el mailer. Modificar las vistas relacionadas con el registro y la sesión del usuario. Lógica adicional para el botón de Ver Compra. Se agrega funcionamiento al botón de Comprar y Cancelar._
 
 **¿Qué problemas tuvimos?**
 
