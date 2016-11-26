@@ -308,3 +308,19 @@ _Presentar la Demo 2._
 
 #Día 24 (25/11): DEMO 2
 _______________________________________________________________________________________________________________
+#Sprint 3
+Scrum Master: Rocío Madou
+
+##Día 25 (26/11)
+
+**¿Qué hicimos hoy?**
+
+_ _
+
+**¿Qué problemas tuvimos?**
+
+_ _
+
+**¿Qué haremos mañana?**
+
+_ _
