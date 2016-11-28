@@ -329,6 +329,20 @@ _Continuar investigando para corregir la historia rechazadaa._
 
 **¿Qué hicimos hoy?**
 
+_Agregamos el ID de cada usuario a las compras efectuadas para luego mostrar sus datos en el reporte. Además, comenzamos con la implementación de la historia de usuario correspondiente al reporte sobre ganancias._
+
+**¿Qué problemas tuvimos?**
+
+_Problemas al agregar una tabla en la vista, ya que la barra lateral derecha se desplaza inadecuadamente. _
+
+**¿Qué haremos mañana?**
+
+_Tratar de corregir el error de la barra lateral. Continuar con la implementación de los reportes y averiguar sobre cómo darle formato al timestamps._
+
+##Día 27 (28/11)
+
+**¿Qué hicimos hoy?**
+
 _ _
 
 **¿Qué problemas tuvimos?**
