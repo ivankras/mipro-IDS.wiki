@@ -315,6 +315,20 @@ Scrum Master: Rocío Madou
 
 **¿Qué hicimos hoy?**
 
+_Terminamos las funcionalidades de ver los favores pedidos y la posibilidad de borrar un favor publicado por parte del administraor._
+
+**¿Qué problemas tuvimos?**
+
+_Desconocimiento del mal funcionamiento de devise en cuanto a la confirmación de la contraseña. Problema que imposibilita el borrado del primer logro de la lista._
+
+**¿Qué haremos mañana?**
+
+_Continuar investigando para corregir la historia rechazadaa._
+
+##Día 26 (27/11)
+
+**¿Qué hicimos hoy?**
+
 _ _
 
 **¿Qué problemas tuvimos?**
