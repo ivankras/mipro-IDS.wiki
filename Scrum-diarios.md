@@ -343,6 +343,20 @@ _Tratar de corregir el error de la barra lateral. Continuar con la implementaci�
 
 **¿Qué hicimos hoy?**
 
+_Empezamos y logramos terminar las historias correspondientes al agregado y respuesta a un comentario. Solucionamos el problema de comprobación de contraseña, que no era validado por devise. Corregimos el error que desplazaba la barra lateral. Agregamos campos para seleccionar fechas iniciales y finales. Agregamos fechas por defecto. Además agregamos los métodos correspondientes al modelo y al controlador para que el filtrado funcione adecuadamente._
+
+**¿Qué problemas tuvimos?**
+
+_Continúa la problemática con respecto al borrado del primer logro de la lista._
+
+**¿Qué haremos mañana?**
+
+_Agregar validaciones en los filtrados. Comenzar con las historias para la elección del candidato correspondiente a la resolución de la gauchada._
+
+##Día 28 (29/11)
+
+**¿Qué hicimos hoy?**
+
 _ _
 
 **¿Qué problemas tuvimos?**
