@@ -357,12 +357,27 @@ _Agregar validaciones en los filtrados. Comenzar con las historias para la elecc
 
 **¿Qué hicimos hoy?**
 
-_ _
+_Agregamos validaciones de fechas máximas y mínimas en los filtrados. Agregamos los valores totales correspondientes al período ingresado. Agregamos un botón para reiniciar búsqueda. Agregamos un botón para redirigir hacia los reportes en la barrera lateral de Administrador. Agregamos el reporte que muestra un ranking de usuarios (junto con sus datos) ordenados de manera descendente. _
 
 **¿Qué problemas tuvimos?**
 
-_ _
+_Problemas en el filtrado de las gauchadas que serán mostradas para cada historia respectivamente. Continúa la imposibilidad de borrar el primer logro de la lista._
 
 **¿Qué haremos mañana?**
 
-_ _
+_Consultar acerca de las problemáticas surgidas. Terminar con las historias basadas en la vista de los ofrecimientos propios._
+
+
+##Día 29 (30/11)
+
+**¿Qué hicimos hoy?**
+
+_Consultamos la resolución de las problemáticas especificadas en el día 28. Continuamos con las historias de usuarios basadas en los ofrecimientos. Arreglamos el problema de validación de logro. Comenzamos la historia del favor y avamzamos en ella._
+
+**¿Qué problemas tuvimos?**
+
+_Funcionamiento de lo descrito anteriormente sin poder ser probado, ni agregado el botón de ver reseña, por dependencias funcionales. Conflictos en la implementación por código programado anteriormente sin un propósito específico._
+
+**¿Qué haremos mañana?**
+
+_Continuar con la implementación de las historias restantes. En caso de presentar dudas, hacer consulta en clase._
