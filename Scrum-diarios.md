@@ -334,7 +334,7 @@ _Agregamos el ID de cada usuario a las compras efectuadas para luego mostrar sus
 
 **¿Qué problemas tuvimos?**
 
-_Problemas al agregar una tabla en la vista, ya que la barra lateral derecha se desplaza inadecuadamente. _
+_Problemas al agregar una tabla en la vista, ya que la barra lateral derecha se desplaza inadecuadamente._
 
 **¿Qué haremos mañana?**
 
