@@ -357,7 +357,7 @@ _Agregar validaciones en los filtrados. Comenzar con las historias para la elecc
 
 **¿Qué hicimos hoy?**
 
-_Agregamos validaciones de fechas máximas y mínimas en los filtrados. Agregamos los valores totales correspondientes al período ingresado. Agregamos un botón para reiniciar búsqueda. Agregamos un botón para redirigir hacia los reportes en la barrera lateral de Administrador. Agregamos el reporte que muestra un ranking de usuarios (junto con sus datos) ordenados de manera descendente. _
+_Agregamos validaciones de fechas máximas y mínimas en los filtrados. Agregamos los valores totales correspondientes al período ingresado. Agregamos un botón para reiniciar búsqueda. Agregamos un botón para redirigir hacia los reportes en la barrera lateral de Administrador. Agregamos el reporte que muestra un ranking de usuarios (junto con sus datos) ordenados de manera descendente._
 
 **¿Qué problemas tuvimos?**
 
@@ -367,12 +367,11 @@ _Problemas en el filtrado de las gauchadas que serán mostradas para cada histor
 
 _Consultar acerca de las problemáticas surgidas. Terminar con las historias basadas en la vista de los ofrecimientos propios._
 
-
 ##Día 29 (30/11)
 
 **¿Qué hicimos hoy?**
 
-_Consultamos la resolución de las problemáticas especificadas en el día 28. Continuamos con las historias de usuarios basadas en los ofrecimientos. Arreglamos el problema de validación de logro. Comenzamos la historia del favor y avamzamos en ella._
+_Consultamos la resolución de las problemáticas especificadas en el día 28. Continuamos con las historias de usuarios basadas en los ofrecimientos. Arreglamos el problema de validación de logro. Comenzamos la historia del favor y avanzamos en ella._
 
 **¿Qué problemas tuvimos?**
 
@@ -381,3 +380,60 @@ _Funcionamiento de lo descrito anteriormente sin poder ser probado, ni agregado 
 **¿Qué haremos mañana?**
 
 _Continuar con la implementación de las historias restantes. En caso de presentar dudas, hacer consulta en clase._
+
+##Día 30 (1/12)
+
+**¿Qué hicimos hoy?**
+
+_Modificamos algunas vistas con el objetivo de mejorar su apariencia._
+
+**¿Qué problemas tuvimos?**
+
+_Problemas con la implementación de la última historia. Mal funcionamiento de una ruta, cuyo destino es el método post._
+
+**¿Qué haremos mañana?**
+
+_Consultar una solución para el manejo de rutas. Comenzar con la historia de elección de un ofrecimiento._
+
+##Día 29 (2/12)
+
+**¿Qué hicimos hoy?**
+
+_Consultamos dudas acerca del tema de clase rutas. Comenzamos con la historia correspondiente a la elección de un candidato que se ofreció._
+
+**¿Qué problemas tuvimos?**
+
+_La correlación de los datos de cada base de datos local no era correcta, lo que llevaba a la aparición de errores._
+
+**¿Qué haremos mañana?**
+
+_Terminar la historia de la elección del candidato y verificar que todas las funcionalidades actúen según corresponde._
+
+
+##Día 31 (3/12)
+
+**¿Qué hicimos hoy?**
+
+_Agregamos el botón para ver la reseña una vez terminado el favor. Modificamos la vista de los comentarios._
+
+**¿Qué problemas tuvimos?**
+
+_Problemas en el funcionamiento de un cartel de confirmación que no aparecía._
+
+**¿Qué haremos mañana?**
+
+_Terminar detalles de vistas del show de favor y probar todo el ciclo desde que se pide el favor hasta que se termina y se ve terminado._
+
+##Día 32 (4/12)
+
+**¿Qué hicimos hoy?**
+
+_Arreglamos el problema con el modal. Terminamos de agregar todos los componentes necesarios en cada vista junto con sus comprobaciones. Comprobamos que el ciclo del favor funciona correctamente._
+
+**¿Qué problemas tuvimos?**
+
+_Problemas con el show de perfil que siempre mostraba los datos del usuario logeado, no siendo eso lo que se buscaba._
+
+**¿Qué haremos mañana?**
+
+_Subir el proyecto al entorno de producción._
