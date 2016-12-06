@@ -453,7 +453,7 @@ _Modificación indeseada de las vistas el subir el sitio._
 
 _Preparar la presentación de las instancias de modelos necesarias para la presentación final del proyecto._
 
-##Día 34 (5/12)
+##Día 34 (6/12)
 
 **¿Qué hicimos hoy?**
 
@@ -466,3 +466,6 @@ _Ninguno. Ya terminamos!_
 **¿Qué haremos mañana?**
 
 _Presentar la Demo 3._
+
+#Día 35 (7/12): DEMO 3
+_______________________________________________________________________________________________________________
