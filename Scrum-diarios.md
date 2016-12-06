@@ -1,5 +1,6 @@
 #Sprint 1
 Scrum Master: Iván Krasowski Bissio
+
 ##Día 1 (2/11)
 **¿Qué hicimos hoy?**
 
@@ -432,8 +433,36 @@ _Arreglamos el problema con el modal. Terminamos de agregar todos los componente
 
 **¿Qué problemas tuvimos?**
 
-_Problemas con el show de perfil que siempre mostraba los datos del usuario logeado, no siendo eso lo que se buscaba._
+_Problemas con el show de perfil que siempre mostraba los datos del usuario logueado, no siendo eso lo que se buscaba._
 
 **¿Qué haremos mañana?**
 
 _Subir el proyecto al entorno de producción._
+
+##Día 33 (5/12)
+
+**¿Qué hicimos hoy?**
+
+_Se cargó el sitio en Heroku._
+
+**¿Qué problemas tuvimos?**
+
+_Modificación indeseada de las vistas el subir el sitio._
+
+**¿Qué haremos mañana?**
+
+_Preparar la presentación de las instancias de modelos necesarias para la presentación final del proyecto._
+
+##Día 34 (5/12)
+
+**¿Qué hicimos hoy?**
+
+_Preparamos el sitio para su presentación final._
+
+**¿Qué problemas tuvimos?**
+
+_Ninguno. Ya terminamos!_
+
+**¿Qué haremos mañana?**
+
+_Presentar la Demo 3._
